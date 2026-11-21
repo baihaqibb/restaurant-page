@@ -1,5 +1,4 @@
 import "./styles/main.css";
+import Navbar from "./components/navbar.js";
 
-const hello = "Hello world";
-
-console.log(hello);
+Navbar();

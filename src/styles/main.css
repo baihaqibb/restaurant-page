@@ -27,3 +27,7 @@
   --secondary-active: hsl(40, 90%, 40%);
   --neutral: hsl(0, 0%, 70%);
 }
+
+body {
+  background-color: var(--bg-100);
+}
