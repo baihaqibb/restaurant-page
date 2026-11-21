@@ -1,0 +1,35 @@
+@import "main.css";
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  gap: 64px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section--header {
+  font-size: 3rem;
+  text-align: center;
+  font-family: "Sunny Spells Basic";
+  font-weight: 500;
+}
+
+.section--list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+.section--list .card {
+  flex: 1 1 500px;
+  max-width: 500px;
+}

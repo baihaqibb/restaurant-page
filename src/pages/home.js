@@ -4,7 +4,7 @@ import { loadPage } from "../utils/router.js";
 
 const Home = () => {
   const content = document.createElement("div");
-  content.classList.add("content");
+  content.classList.add("content", "home");
 
   const heroSection = document.createElement("div");
   heroSection.classList.add("hero");

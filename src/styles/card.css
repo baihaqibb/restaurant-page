@@ -1,6 +1,6 @@
 @import "./main.css";
 
-.card--container {
+.card {
   display: flex;
   flex-direction: column;
   width: 500px;

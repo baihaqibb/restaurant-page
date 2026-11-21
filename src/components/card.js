@@ -10,7 +10,7 @@ const Card = (
   thumbnail,
 ) => {
   const container = document.createElement("div");
-  container.classList.add("card--container");
+  container.classList.add("card");
 
   const cardImage = document.createElement("div");
   cardImage.classList.add("card--image");
