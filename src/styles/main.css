@@ -34,3 +34,34 @@ body {
   min-height: 100vh;
   grid-template-rows: auto 1fr auto;
 }
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--bg-300);
+  cursor: pointer;
+  box-shadow: 0 8px 16px hsl(0, 0%, 0%, 0.15);
+  font-weight: 500;
+}
+.btn:hover {
+  background-color: var(--bg-200);
+}
+.btn:active {
+  background-color: var(--bg-100);
+}
+.btn--xl {
+  font-size: 1.5rem;
+  padding: 16px 32px;
+}
+
+.btn.btn--primary {
+  background-color: var(--primary);
+  color: white;
+}
+.btn.btn--primary:hover {
+  background-color: var(--primary-hover);
+}
+.btn.btn--primary:active {
+  background-color: var(--primary-active);
+}
