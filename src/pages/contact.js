@@ -1,7 +1,8 @@
 const Contact = () => {
-  const content = document.querySelector("main#content");
+  const content = document.createElement("div");
+  content.textContent = "Contact";
 
-  content.append("Contact");
+  return content;
 };
 
 export default Contact;

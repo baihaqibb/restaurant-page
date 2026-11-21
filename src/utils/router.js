@@ -6,25 +6,28 @@ import Contact from "../pages/contact.js";
 import Footer from "../components/footer.js";
 
 const loadPage = (page) => {
-  Navbar();
+  const body = document.body;
+  body.textContent = "";
+
+  body.appendChild(Navbar(page));
   switch (page) {
     case "Home":
-      Home();
+      body.appendChild(Home());
       break;
     case "Menu":
-      Menu();
+      body.appendChild(Menu());
       break;
     case "About":
-      About();
+      body.appendChild(About());
       break;
     case "Contact":
-      Contact();
+      body.appendChild(Contact());
       break;
     default:
       console.error("404: Page not found");
       break;
   }
-  Footer();
+  body.appendChild(Footer());
 };
 
 export { loadPage };

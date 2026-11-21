@@ -1,7 +1,8 @@
 const Home = () => {
-  const content = document.querySelector("main#content");
+  const content = document.createElement("div");
+  content.textContent = "Home";
 
-  content.append("Home");
+  return content;
 };
 
 export default Home;

@@ -1,9 +1,7 @@
 import "../styles/navbar.css";
 import logoSvg from "../assets/chef-hat.svg";
 
-const Navbar = () => {
-  const header = document.querySelector("header");
-
+const Navbar = (currentPage = "") => {
   const navbarDiv = document.createElement("div");
   navbarDiv.classList.add("navbar");
 
@@ -25,16 +23,28 @@ const Navbar = () => {
   links.classList.add("links");
   const homeBtn = document.createElement("button");
   homeBtn.textContent = "Home";
-  homeBtn.classList.add("links--home", "current");
+  homeBtn.classList.add(
+    "links--home",
+    currentPage === "Home" ? "current" : null,
+  );
   const menuBtn = document.createElement("button");
   menuBtn.textContent = "Menu";
-  menuBtn.classList.add("links--menu");
+  menuBtn.classList.add(
+    "links--menu",
+    currentPage === "Menu" ? "current" : null,
+  );
   const aboutBtn = document.createElement("button");
   aboutBtn.textContent = "About";
-  aboutBtn.classList.add("links--about");
+  aboutBtn.classList.add(
+    "links--about",
+    currentPage === "About" ? "current" : null,
+  );
   const contactBtn = document.createElement("button");
   contactBtn.textContent = "Contact";
-  contactBtn.classList.add("links--contact");
+  contactBtn.classList.add(
+    "links--contact",
+    currentPage === "Contact" ? "current" : null,
+  );
   links.appendChild(homeBtn);
   links.appendChild(menuBtn);
   links.appendChild(aboutBtn);
@@ -43,7 +53,7 @@ const Navbar = () => {
   navbarDiv.appendChild(logo);
   navbarDiv.appendChild(links);
 
-  header.appendChild(navbarDiv);
+  return navbarDiv;
 };
 
 export default Navbar;

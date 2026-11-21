@@ -1,7 +1,8 @@
 const About = () => {
-  const content = document.querySelector("main#content");
+  const content = document.createElement("div");
+  content.textContent = "About";
 
-  content.append("About");
+  return content;
 };
 
 export default About;

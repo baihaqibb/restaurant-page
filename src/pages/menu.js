@@ -1,7 +1,8 @@
 const Menu = () => {
-  const content = document.querySelector("main#content");
+  const content = document.createElement("div");
+  content.textContent = "Menu";
 
-  content.append("Menu");
+  return content;
 };
 
 export default Menu;
