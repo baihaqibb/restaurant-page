@@ -1,8 +1,4 @@
 import "./styles/main.css";
-import Navbar from "./components/navbar.js";
-import Footer from "./components/footer.js";
-import Home from "./pages/home.js";
+import { loadPage } from "./utils/router.js";
 
-Navbar();
-Home();
-Footer();
+loadPage("Home");
