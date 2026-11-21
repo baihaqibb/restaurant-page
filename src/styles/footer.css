@@ -1,0 +1,9 @@
+@import "main.css";
+
+.footer {
+  background-color: var(--neutral);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

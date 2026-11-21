@@ -30,4 +30,7 @@
 
 body {
   background-color: var(--bg-100);
+  display: grid;
+  min-height: 100vh;
+  grid-template-rows: auto 1fr auto;
 }
