@@ -35,7 +35,7 @@ const bevs = [
 
 const Menu = () => {
   const content = document.createElement("div");
-  content.classList.add("content");
+  content.classList.add("content", "menu");
 
   const foodSection = document.createElement("div");
   foodSection.classList.add("section");

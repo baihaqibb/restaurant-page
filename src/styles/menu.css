@@ -1,6 +1,6 @@
 @import "main.css";
 
-.content {
+.content.menu {
   position: relative;
   display: flex;
   flex-direction: column;
